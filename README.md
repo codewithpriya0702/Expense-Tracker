@@ -12,5 +12,6 @@ A responsive Expense Tracker built using HTML,CSS and JavaScript. It allows user
    * JavaScript
    * Local Storage
      ## Live Demo
-     coming soon
+      https://codewithpriya0702.github.io/Expense-Tracker/
+
    
